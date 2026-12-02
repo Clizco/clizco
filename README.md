@@ -107,7 +107,7 @@ A production logistics ecosystem connecting merchants, customers, and delivery d
 - Geographic delivery zones and dynamic pricing
 - Web administration and mobile applications
 
-**Repository:** [admin-get](https://github.com/Clizco/admin-get)
+**Case study:** [getpack-case-study](https://github.com/Clizco/getpack-case-study) (source code is private)
 
 ---
 
