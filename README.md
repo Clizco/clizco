@@ -229,6 +229,6 @@ I'm always interested in discussing software engineering, interesting technical 
 
 **Good software solves problems. Great software keeps solving them as systems grow.**
 
-[GitHub](https://github.com/Clizco) · [LinkedIn](https://www.linkedin.com/)
+[GitHub](https://github.com/Clizco) · [LinkedIn](https://www.linkedin.com/in/abraham-gonzalez-dev)
 
 </div>
