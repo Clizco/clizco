@@ -20,9 +20,9 @@ I'm a **Software Engineer and Full-Stack Developer** with hands-on experience bu
 
 My work spans the entire software development lifecycle, from designing APIs and database architectures to implementing frontend interfaces, automated testing, CI/CD pipelines, and production deployments.
 
-I primarily work with **Java, Spring Boot, TypeScript, React, Node.js, and PostgreSQL**, with a strong interest in backend engineering, system architecture, and software reliability.
+I primarily work with **Java, Spring Boot, TypeScript, React, Node.js, and SQL databases (PostgreSQL, MySQL/MariaDB)**, with a strong interest in backend engineering, system architecture, and software reliability.
 
-Currently pursuing **Computer Engineering**, alongside studies in **Big Data and Artificial Intelligence** at Universidad Europea del Atlántico in Spain.
+Currently pursuing **Computer Engineering** at Universidad Europea del Atlántico in Spain.
 
 I believe great software should be more than functional: it should be maintainable, efficient, secure, and built to evolve.
 
@@ -35,7 +35,8 @@ I believe great software should be more than functional: it should be maintainab
 - 🚀 Developing production platforms for logistics, fleet operations, and business management
 - 🧪 Focused on automated testing, code quality, and reliable deployments
 - ☁️ Expanding my expertise in cloud infrastructure, DevOps, and system design
-- 🎓 Computer Engineering · Big Data & Artificial Intelligence
+- 🤖 Building AI-powered features with the OpenAI API, OCR and computer vision
+- 🎓 Computer Engineering student
 - 🌍 Based in Spain · Open to remote and international opportunities
 - 🗣️ Spanish (Native) · English (B2+)
 
@@ -87,7 +88,7 @@ I believe great software should be more than functional: it should be maintainab
 
 ### Testing
 
-`JUnit` · `Mockito` · `Jest` · `Jasmine` · `Selenium` · `Integration Testing` · `CI/CD`
+`JUnit 5` · `Testcontainers` · `Mockito` · `Jest` · `Vitest` · `Supertest` · `Jasmine` · `Selenium` · `Integration Testing` · `CI/CD`
 
 ---
 
@@ -129,19 +130,35 @@ A production platform for managing vehicle fleets, maintenance operations, inspe
 
 ---
 
-### 🖼️ Davinci — Asset Management Platform
+### 🖼️ Davinci — AI Asset Manager
 
-A private production application for managing art collections, assets, permissions, and operational workflows.
+A production application used by a client's logistics and relocation team to catalog and track a large volume of assets, including artwork and vehicles, across locations.
 
-**Stack:** React · TypeScript · Node.js · Express · MariaDB · OpenAI API · Sharp
+**Stack:** React · TypeScript · Node.js · Express · MySQL/MariaDB · OpenAI API (GPT-4 Vision) · Sharp
 
 **Engineering highlights:**
+- AI cataloging: GPT-4 Vision analyzes each asset's photo to write its description, tag it, classify it and suggest a market price
 - Role-based access control with 45 permissions
-- AI-assisted functionality through OpenAI integration
 - Automated image processing and thumbnail generation
 - Reporting, asset tracking, and workflow management
 
 **Status:** Private client project
+
+---
+
+### 🎮 Una Regla Más — Multiplayer Survival Game for Roblox
+
+A multiplayer survival game in closed beta: 13 maps and 103 events (12 bosses) orchestrated by a "Chaos Director" that combines rules by category, intensity budget and compatibility.
+
+**Stack:** Luau · Roblox Studio · Rojo · Git · Python
+
+**Engineering highlights:**
+- Server-authoritative design: rate-limited request gateway, payload and movement validation
+- DataStore profiles with session locking to prevent item and currency duplication
+- ~290 automated tests with a custom runner inside Roblox Studio
+- Built by coordinating a team of AI coding agents (GPT and Claude) with file ownership rules and mandatory tests
+
+**Showcase:** [una-regla-mas-showcase](https://github.com/Clizco/una-regla-mas-showcase) (source code is private)
 
 ---
 
@@ -175,6 +192,24 @@ Business management application designed to centralize customer operations, supp
 ---
 
 ## 📦 Open Source
+
+### [spring-audit-trail](https://github.com/Clizco/spring-audit-trail)
+
+[![JitPack](https://jitpack.io/v/Clizco/spring-audit-trail.svg)](https://jitpack.io/#Clizco/spring-audit-trail)
+[![CI](https://github.com/Clizco/spring-audit-trail/actions/workflows/ci.yml/badge.svg)](https://github.com/Clizco/spring-audit-trail/actions/workflows/ci.yml)
+
+Automatic audit trail for Spring Boot: who changed what, when and from where.
+
+**Features:**
+- Real field-level diffs taken from Hibernate's dirty checking
+- The authenticated user from Spring Security, plus request context
+- One entry per entity per transaction, written after commit; rolled-back transactions write nothing
+- Secret-looking fields redacted by default, and lazy associations recorded by id without loading them
+- Pluggable storage, with tests against real databases using JUnit 5 and Testcontainers
+
+**Stack:** Java 21 · Spring Boot 4 · Hibernate
+
+---
 
 ### [express-audit-trail](https://github.com/Clizco/express-audit-trail)
 
@@ -216,7 +251,7 @@ Developed from real production requirements and designed for reusable backend ar
 - Scalable application and API architecture
 - Cloud infrastructure and deployment automation
 - Software testing, security, and performance
-- Big Data and Artificial Intelligence
+- AI integrations in real products (OpenAI, OCR, computer vision)
 - Building maintainable and production-ready software
 
 ---
